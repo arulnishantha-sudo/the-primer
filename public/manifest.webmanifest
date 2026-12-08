@@ -1,0 +1,19 @@
+{
+  "name": "THE PRIMER",
+  "short_name": "PRIMER",
+  "description": "Your mind. Your universe. Your AI.",
+  "theme_color": "#090b18",
+  "background_color": "#090b18",
+  "display": "standalone",
+  "orientation": "portrait",
+  "start_url": "/",
+  "scope": "/",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

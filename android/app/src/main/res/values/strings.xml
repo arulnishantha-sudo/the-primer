@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">THE PRIMER</string>
+    <string name="title_activity_main">THE PRIMER</string>
+    <string name="package_name">com.theprimer.learn</string>
+    <string name="custom_url_scheme">com.theprimer.learn</string>
+</resources>
