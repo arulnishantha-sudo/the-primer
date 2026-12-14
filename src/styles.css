@@ -252,3 +252,131 @@ button:disabled { cursor: not-allowed; opacity: .58; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
 }
+
+body { line-height: 1.55; }
+
+.app-shell { padding-right: 0; }
+.main-content { padding: 46px clamp(24px, 4.5vw, 68px) 60px; }
+.page-heading, .soul-heading { gap: 30px; margin-bottom: 36px; }
+.page-heading h1, .soul-heading h1 { line-height: 1.12; }
+.page-heading>div>p, .soul-heading>div>p { max-width: 520px; font-size: 13px; line-height: 1.75; }
+.eyebrow { font-size: 10px; }
+.welcome-description { font-size: 14px; line-height: 1.8; }
+.welcome-tagline { font-size: 16px; }
+.welcome-copy h1 { line-height: 1.04; }
+
+.button { min-height: 46px; padding-inline: 20px; font-size: 13px; }
+.button-primary { box-shadow: 0 8px 26px #8871e233; }
+.icon-button { width: 38px; height: 38px; }
+.install-button { min-height: 38px; padding-inline: 12px; font-size: 10px; }
+.nav-item { min-height: 43px; padding-inline: 12px; border-radius: 9px; font-size: 12px; }
+.nav-mode { border-radius: 9px; }
+.nav-mode strong { font-size: 11px; }
+.main-content { min-width: 0; }
+
+.galaxy-panel, .recommendation-panel, .discovery-panel, .soul-nudge,
+.conversation-panel, .soul-context, .challenge-setup, .quiz-run,
+.arena-aside-card, .attempt-card, .memory-library, .memory-canvas,
+.constellation-panel, .week-panel, .insight-panel {
+  border-color: rgba(189, 184, 231, .16);
+  box-shadow: 0 16px 42px rgba(2, 3, 12, .16);
+}
+.galaxy-panel, .recommendation-panel, .discovery-panel, .soul-nudge,
+.conversation-panel, .soul-context, .challenge-setup, .quiz-run,
+.arena-aside-card, .attempt-card, .constellation-panel, .week-panel,
+.insight-panel { border-radius: 12px; }
+.recommendation-panel, .discovery-panel { padding: 20px; }
+.challenge-setup, .quiz-run { padding: 26px; }
+.attempt-card, .arena-aside-card, .constellation-panel,
+.week-panel, .insight-panel { padding: 19px; }
+.memory-workspace { border-radius: 12px; }
+.memory-type { min-height: 68px; padding: 12px 14px; border-radius: 9px; }
+.memory-type>b, .memory-list-copy>b { font-size: 11px; }
+.memory-type>small, .memory-list-copy>small { font-size: 9px; }
+.memory-list-copy>span { font-size: 9px; }
+.memory-list-item { min-height: 62px; padding: 12px 7px; }
+.editor-title { font-size: 25px; }
+.editor-canvas textarea { font-size: 13px; line-height: 1.75; }
+.memory-search { min-height: 39px; }
+.memory-search input { font-size: 11px; }
+.growth-metric>div>span { font-size: 9px; }
+.growth-metric>small { font-size: 9px; }
+.week-panel>p, .insight-panel>p { font-size: 10px; line-height: 1.7; }
+.panel-kicker { font-size: 9px; }
+.recommendation-panel p, .discovery-panel p { font-size: 11px; line-height: 1.75; }
+.recommendation-panel h3, .discovery-panel h3 { font-size: 18px; }
+.planet-info b { font-size: 12px; }
+.planet-info small { font-size: 9px; }
+.topic-node { min-height: 64px; }
+.topic-node-copy>b { font-size: 13px; }
+.topic-node-copy>small, .topic-node-copy>span { font-size: 9px; }
+.message-bubble, .composer textarea { font-size: 12px; }
+.conversation-empty>p { font-size: 11px; line-height: 1.75; }
+.suggestion-list button { min-height: 36px; padding: 8px 12px; font-size: 10px; }
+.answer-options button { min-height: 44px; padding: 9px 11px; font-size: 11px; }
+.difficulty-option { min-height: 91px; }
+.difficulty-option b { font-size: 12px; }
+.difficulty-option small { font-size: 9px; }
+.toast { padding: 13px 15px; border-radius: 10px; font-size: 12px; }
+
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .memory-type, .difficulty-option, .answer-options button, .topic-node,
+  .nav-item, .icon-button, .install-button, .streak-chip, .profile-button,
+  .composer-tool, .planet {
+    transition: border-color .2s ease, background-color .2s ease,
+      box-shadow .2s ease, color .2s ease, transform .2s ease;
+  }
+  .memory-type:hover, .difficulty-option:hover, .answer-options button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(2, 3, 12, .24);
+  }
+  .install-button:hover, .streak-chip:hover, .profile-button:hover,
+  .composer-tool:hover { border-color: #b7a3ff70; }
+}
+
+@media (max-width: 900px) {
+  .main-content { padding: 34px 24px 54px; }
+  .page-heading, .soul-heading { margin-bottom: 27px; }
+  .universe-layout, .arena-layout, .growth-grid { grid-template-columns: 1fr; }
+  .universe-aside { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+  .soul-nudge { grid-column: 1 / -1; }
+  .arena-aside { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .memory-workspace { grid-template-columns: minmax(235px, .8fr) minmax(0, 1.5fr); }
+  .memory-types { gap: 9px; }
+  .memory-type { grid-template-columns: 22px 1fr; }
+  .memory-type>small { grid-column: 2; }
+  .constellation-panel { min-height: 345px; }
+}
+
+@media (max-width: 620px) {
+  .main-content { padding: 27px 16px 50px; }
+  .page-heading, .soul-heading { gap: 14px; margin-bottom: 23px; }
+  .page-heading h1, .soul-heading h1 { line-height: 1.08; }
+  .page-heading>div>p, .soul-heading>div>p { font-size: 12px; }
+  .welcome-description { font-size: 13px; }
+  .button { min-height: 44px; padding-inline: 15px; font-size: 12px; }
+  .universe-aside { grid-template-columns: 1fr 1fr; }
+  .recommendation-panel, .discovery-panel { padding: 14px; }
+  .memory-page .page-heading { align-items: flex-end; }
+  .memory-types { gap: 8px; }
+  .memory-type { min-height: 58px; padding: 9px 10px; }
+  .memory-type>b { font-size: 10px; }
+  .memory-type>small { font-size: 8px; }
+  .memory-workspace { grid-template-columns: minmax(0, 1fr); }
+  .memory-editor { padding: 16px; }
+  .editor-title { font-size: 21px; }
+  .editor-canvas textarea { font-size: 12px; }
+  .challenge-setup, .quiz-run { padding: 17px 14px; }
+  .difficulty-option { min-height: 82px; }
+  .arena-aside { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .week-panel, .insight-panel, .constellation-panel { padding: 14px; }
+}
+
+@media (max-width: 380px) {
+  .main-content { padding-inline: 12px; }
+  .universe-aside, .arena-aside { grid-template-columns: 1fr; }
+  .soul-nudge { grid-column: auto; }
+  .memory-type { grid-template-columns: 20px minmax(0, 1fr); gap: 3px 6px; }
+  .memory-type>b { font-size: 9px; }
+  .create-note { padding-inline: 8px; }
+}
